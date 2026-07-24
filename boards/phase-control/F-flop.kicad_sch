@@ -3715,7 +3715,7 @@
 			)
 		)
 	)
-	(global_label "CP"
+	(global_label "CP_{1}"
 		(shape input)
 		(at 182.88 95.25 270)
 		(fields_autoplaced yes)
@@ -3727,7 +3727,7 @@
 		)
 		(uuid "39d9dbdd-63de-480a-a9fb-bc1a8338dc1d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 182.88 100.7752 90)
+			(at 182.88 101.7936 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
